@@ -19,6 +19,19 @@ Search, extract and monitor the live web through one API and one MCP server. Eve
 
 The badge above is live: it reads stripe.com's authority from our link graph each time this page loads. Put one for your own domain on any page, free and with no key.
 
+## Open Source Claude Code Skills (Free, MIT, No API Key Required)
+
+Four audits your agent runs end to end, each with its playbooks, a standard library Python script and tests. Add any one marketplace and all four install from it.
+
+| Skill | What it does | Install in Claude Code |
+| --- | --- | --- |
+| [open-govcon-recompete-audit](https://github.com/Specstreamai/open-govcon-recompete-audit) | Ranks the US federal prime contracts ending 2026 to 2028 by NAICS, agency and incumbent, zero option year contracts first, into a BD ready report and CSV | `/plugin marketplace add Specstreamai/open-govcon-recompete-audit`<br>`/plugin install open-govcon-recompete-audit@specstream` |
+| [open-dora-audit](https://github.com/Specstreamai/open-dora-audit) | EU DORA fourth party audit: your ICT vendors' subprocessors, GLEIF LEI health, concentration score and ESA `B_05.01` and `B_05.02` CSVs | `/plugin marketplace add Specstreamai/open-dora-audit`<br>`/plugin install open-dora-audit@specstream` |
+| [open-backlink-audit](https://github.com/Specstreamai/open-backlink-audit) | Domain authority, referring domain gap and anchor text audit against your competitors, with a live authority badge | `/plugin marketplace add Specstreamai/open-backlink-audit`<br>`/plugin install open-backlink-audit@specstream` |
+| [open-cse-migration](https://github.com/Specstreamai/open-cse-migration-skill) | Finds every Google Custom Search JSON API call in a repo, prices the move and patches it before the January 1, 2027 shutdown | `/plugin marketplace add Specstreamai/open-cse-migration-skill`<br>`/plugin install open-cse-migration@specstream` |
+
+Live versions of the same work: [expiring contract lookup](https://specstream.ai/tools/expiring-contract-lookup) · [domain intel](https://specstream.ai/tools/domain-intel) · [DORA API](https://specstream.ai/dora-api) · [Backlinks API](https://specstream.ai/backlinks-api)
+
 ## APIs
 
 | API | Calls | Price |
