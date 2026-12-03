@@ -64,6 +64,8 @@ The local proxy is [`specstream-mcp-stdio`](https://pypi.org/project/specstream-
 | [DORA subprocessor check](https://specstream.ai/tools/dora-subprocessor-check) | A SaaS vendor's subprocessors with their LEIs, as Register of Information rows |
 | [Google CSE migrator](https://specstream.ai/tools/google-cse-migrator) | Move a Custom Search JSON API call before Google closes it on January 1, 2027 |
 | [Domain intel](https://specstream.ai/tools/domain-intel) | Authority, rank, site profile, contacts and top anchors of a domain in one view |
+| [Token tax calculator](https://specstream.ai/tools/token-tax-calculator) | How many tokens a search reply puts in front of your model, and what that costs per 1,000 searches |
+| [Domain profiles](https://specstream.ai/data/domain/stripe.com) | A public page per domain with its authority, referring domains, rank and top backlinks, for example stripe.com |
 
 ## Open developer kits (MIT)
 
@@ -82,6 +84,7 @@ The local proxy is [`specstream-mcp-stdio`](https://pypi.org/project/specstream-
 | Repo | What is in it | Live |
 | --- | --- | --- |
 | [google-custom-search-replacement](https://github.com/Specstreamai/google-custom-search-replacement) | Drop in `/customsearch/v1` wrappers for Python, LangChain, TypeScript, Go and cURL, with a parity benchmark. $1 per 1,000 searches, against $5 per 1,000 at Google. | [Migration tool](https://specstream.ai/tools/google-cse-migrator) |
+| [web-search-api-benchmarks](https://github.com/Specstreamai/web-search-api-benchmarks) | Reproducible cost, latency and token benchmarks for SpecStream, Google CSE, Exa, Tavily, Firecrawl, Brave and SerpApi. The [token tax](https://github.com/Specstreamai/web-search-api-benchmarks/tree/main/token-tax) run of December 3, 2026 (300 calls): Exa with text sends 13.0x and Tavily with raw content 17.1x the tokens of SpecStream compact. | [Token tax calculator](https://specstream.ai/tools/token-tax-calculator) |
 | [awesome-web-search-benchmarks](https://github.com/Specstreamai/awesome-web-search-benchmarks) | All 15 public web search, research and extraction benchmarks, with scores, prices and a runner that reproduces a comparison on any search API. | [Scores and method](https://specstream.ai/benchmarks) · [Raw traces](https://huggingface.co/datasets/SpecStreamAI/benchmark-results) |
 | [specstream-agent-starters](https://github.com/Specstreamai/specstream-agent-starters) | Starters for Claude, Cursor, Windsurf, OpenAI Agents SDK, LangChain, CrewAI and Vercel AI SDK, plus an agent that pays per call in USDC on Base with x402. | [MCP setup](https://specstream.ai/docs/mcp) |
 | [saas-ai-subprocessors-2026](https://github.com/Specstreamai/saas-ai-subprocessors-2026) | The GDPR subprocessor lists of 6,812 SaaS and AI companies. 1,946 name Anthropic and 1,836 name OpenAI. | [Subprocessor checker](https://specstream.ai/tools/subprocessor-checker) · [Dataset](https://huggingface.co/datasets/SpecStreamAI/saas-ai-subprocessors-2026) |
