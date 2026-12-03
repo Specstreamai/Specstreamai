@@ -13,11 +13,21 @@
 
 Search, extract and monitor the live web through one API and one MCP server. Every value comes back with its source URL and the time it was read.
 
-- **#1 on WideSearch and 99 on SimpleQA Verified**, first across 15 public web search and extraction benchmarks. Every raw answer and score file is public: [scores and method](https://specstream.ai/benchmarks).
+- **#1 on WideSearch and 99 on SimpleQA Verified.** Every raw answer and score file is public: [scores and method](https://specstream.ai/benchmarks).
 - **Our own index of 6.7 billion web pages, hosted in Frankfurt, Germany, in the EU.** Each search runs on the index and on the live web at once.
 - **$2 of credit when you sign up, no card.** [Create an account](https://specstream.ai/signup).
 
 The badge above is live: it reads stripe.com's authority from our link graph each time this page loads. Put one for your own domain on any page, free and with no key.
+
+## Start here
+
+| | |
+| --- | --- |
+| **Search and Extract API** | Fast search at $1 per 1,000 calls and Markdown extract at $0.80 per 1,000 pages, with $2 of credit at [sign up](https://specstream.ai/signup) and no card. **$49 once buys 80,000 fast searches that never expire:** [specstream.ai/deals](https://specstream.ai/deals) |
+| **Google Custom Search ends January 1, 2027** | Find and move every call in one command: `pip install google-cse-migrator` then `google-cse-migrator .`, or `npx @specstream/google-cse-migrator .` with nothing to install. Or paste your code at [specstream.ai/tools/google-cse-migrator](https://specstream.ai/tools/google-cse-migrator). The same JSON comes back, so your parsing code stays. |
+| **Open Web Authority 100K** | The 100,000 most linked commercial domains, ranked by the link graph of a 223.9 million domain index. CC BY 4.0, DOI [10.5281/zenodo.24798026](https://doi.org/10.5281/zenodo.24798026), repo [open-web-authority](https://github.com/Specstreamai/open-web-authority). Check any domain free at the [backlink checker](https://specstream.ai/tools/backlink-checker), or 50 domains per CI run with [open-backlink-check-action](https://github.com/Specstreamai/open-backlink-check-action). |
+| **EU DORA fourth party scanner** | The subprocessors behind each of your ICT providers, with GLEIF LEIs and Register of Information rows, free at [specstream.ai/tools/dora-subprocessor-check](https://specstream.ai/tools/dora-subprocessor-check) and in CI with [dora-subprocessor-check-action](https://github.com/Specstreamai/dora-subprocessor-check-action). The weekly DORA Monitor covers up to 100 providers for $199 a month: [specstream.ai/subprocessor-monitor](https://specstream.ai/subprocessor-monitor) |
+| **Hosted MCP and x402** | One remote MCP server at `https://api.specstream.ai/mcp` for Claude, Cursor, Windsurf and every MCP client. Agents with no account pay per call in USDC with [x402](https://specstream.ai/x402). |
 
 ## Open Source Claude Code Skills (Free, MIT, No API Key Required)
 
@@ -96,12 +106,19 @@ Released December 2026. Every row carries its source URL.
 
 | Dataset | In it | Get it |
 | --- | --- | --- |
-| Open web authority 10K | The 10,000 most linked commercial domains, ranked by the link graph of our 6.77 billion page index | [GitHub](https://github.com/Specstreamai/open-web-authority-10k) · [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/open-web-authority-10k) · [Kaggle](https://www.kaggle.com/datasets/specstream/open-web-authority-10k) |
+| Open Web Authority 100K | The 100,000 most linked commercial domains, ranked by the link graph of a 223.9 million domain index. DOI 10.5281/zenodo.24798026 | [GitHub](https://github.com/Specstreamai/open-web-authority) · [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/open-web-authority) · [Zenodo](https://doi.org/10.5281/zenodo.24798026) |
 | EU DORA SaaS subprocessors with LEI | 10,000 vendor and subprocessor pairs across 4,724 software companies, each with its GLEIF LEI and parent LEI | [GitHub](https://github.com/Specstreamai/eu-dora-saas-subprocessors-lei) · [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/eu-dora-saas-subprocessors-lei) · [Kaggle](https://www.kaggle.com/datasets/specstream/eu-dora-saas-subprocessors-lei) |
 | US federal contracts expiring 2026 to 2028 | The 10,000 highest value contracts, $2.16 trillion of potential value, with incumbent, agency and NAICS | [GitHub](https://github.com/Specstreamai/us-federal-expiring-contracts-2026-2028) · [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-federal-expiring-contracts-2026-2028) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-federal-expiring-contracts-2026-2028) |
 | US H1B visa sponsors 2026 | The top 10,000 sponsors, 1.73 million certified H1B cases, with roles, median wages and DOL sources | [GitHub](https://github.com/Specstreamai/us-h1b-visa-sponsors-2026) · [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-h1b-visa-sponsors-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-h1b-visa-sponsors-2026) |
 | FDA warning letters and 510(k) | 6,639 FDA records since January 2025: 1,089 warning letters and 5,550 510(k) decisions, each linked on fda.gov | [GitHub](https://github.com/Specstreamai/fda-warning-letters-510k-2025-2026) · [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/fda-warning-letters-510k-2025-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/fda-warning-letters-510k-2025-2026) |
-| US commercial building permits 2026 | 10,000 permits of $250K and up from 145 city and county portals, $58.0 billion in total valuation | [GitHub](https://github.com/Specstreamai/us-commercial-building-permits-2026) · [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-commercial-building-permits-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-commercial-building-permits-2026) |
+| US commercial building permits 2026 | 2,500 permits of $250K and up sampled from 49,455, with city portal sources; street addresses and contractors left out | [GitHub](https://github.com/Specstreamai/us-commercial-building-permits-2026) · [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-commercial-building-permits-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-commercial-building-permits-2026) |
+
+| EU DORA ICT vendor concentration | 1,586 vendors ranked by how many of 6,692 software companies name them, with LEI and parent LEI | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/eu-dora-ict-vendor-concentration-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/eu-dora-ict-vendor-concentration-2026) |
+| SEC private fund administrators and prime brokers | 3,994 administrators, prime brokers, custodians and auditors, counted over 126,391 private funds | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-private-fund-administrators-prime-brokers-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-private-fund-administrators-prime-brokers-2026) |
+| EU and UK construction tenders | 2,000 open construction and engineering tenders from 38 countries, of 7,654 open | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/eu-uk-construction-public-tenders-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/eu-uk-construction-public-tenders-2026) |
+| US retail and franchise store locations | 10,000 store rows and the footprint of 447 brands across 243,844 US locations | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-retail-franchise-store-locations-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-retail-franchise-store-locations-2026) |
+| Top websites by product listings | 10,000 domains ranked by product pages, with authority, platform and country | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/top-websites-by-product-listings-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/top-websites-by-product-listings-2026) |
+| Web search API token tax | 300 live calls across SpecStream, Exa and Tavily: tokens, latency and whether the answer is in the reply | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/web-search-api-token-tax-benchmark-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/web-search-api-token-tax-benchmark-2026) · [Calculator](https://specstream.ai/tools/token-tax-calculator) |
 
 ## Live datasets
 
@@ -113,11 +130,11 @@ Each page is a dataset we keep current, with a source URL on every row. The same
 | [Companies adopting AI infrastructure](https://specstream.ai/data/ai-adoption) | 3,232 companies | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/saas-ai-subprocessors-2026) |
 | [Commercial building permits, $250K and up](https://specstream.ai/data/commercial-permits) | 77,107 permits | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-commercial-building-permits-2026) |
 | [Funded startups on SEC Form D](https://specstream.ai/data/funded-startups) | 12,444 startups | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-sec-form-d-startup-funding-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-startup-funding-rounds) |
-| [Enterprise e-commerce stores](https://specstream.ai/data/enterprise-stores) | 166,928 stores | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/enterprise-ecommerce-stores-tech-2026) |
-| [H-1B sponsors and PERM employers](https://specstream.ai/data/h1b-sponsors) | 182,280 employers | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-h1b-perm-visa-sponsors-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-h1b-perm-employers-sample) |
+| [Enterprise ecommerce stores](https://specstream.ai/data/enterprise-stores) | 166,928 stores | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/enterprise-ecommerce-stores-tech-2026) |
+| [H1B sponsors and PERM employers](https://specstream.ai/data/h1b-sponsors) | 182,280 employers | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-h1b-perm-visa-sponsors-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-h1b-perm-employers-sample) |
 | [OSHA violations and penalties](https://specstream.ai/data/osha-violations) | 177,584 inspections | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-osha-safety-inspections-penalties-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/osha-workplace-citations-sample) |
 | [SEC investment advisers by AUM](https://specstream.ai/data/ria-by-aum) | 18,156 advisers | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/sec-investment-advisers) · [Kaggle](https://www.kaggle.com/datasets/specstream/sec-investment-advisers-sample) |
-| [E-commerce brands by platform](https://specstream.ai/data/ecommerce-brands) | 898,095 brands | |
+| [Ecommerce brands by platform](https://specstream.ai/data/ecommerce-brands) | 898,095 brands | |
 
 Row counts read on December 1, 2026. All datasets: [specstream.ai/data](https://specstream.ai/data) · [Hugging Face](https://huggingface.co/SpecStreamAI) · [Kaggle](https://www.kaggle.com/specstream)
 
